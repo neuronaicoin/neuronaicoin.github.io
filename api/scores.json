@@ -1,9 +1,9 @@
 {
  "project": "NEURON AI",
  "chain": "robinhood",
- "generated_at": "2027-01-01T08:13:12.430Z",
- "pool_count": 15,
- "avg_score": 52,
+ "generated_at": "2027-01-01T16:40:44.827Z",
+ "pool_count": 13,
+ "avg_score": 44,
  "docs": "https://neuronaicoin.com",
  "disclaimer": "Activity-health scores, not price predictions. Not financial advice. DYOR.",
  "pools": [
@@ -26,8 +26,8 @@
   },
   {
    "sym": "CASHCAT",
-   "tokenAddr": "0xf25637fa6912219bec60fd0105c26dcb2a3ef8de",
-   "poolAddr": "0x1466c96c661d8a852862297f3133d084f4beba07d5710954ced7d50be7a94c2a",
+   "tokenAddr": "0xfc6e817619a5c780c553fc8c0a546ab43daaf2ea",
+   "poolAddr": "0x73bfb8096cb2b71b423beb8601ef99603073317f5cf821450fc1a2d207474dcd",
    "score": 12,
    "flags": [
     "MICRO LIQ",
@@ -36,29 +36,29 @@
    ],
    "trend": "flat",
    "liq": 0,
-   "vol": 60181293,
-   "mcap": 47039153,
-   "ch24": -0.3,
-   "buys": 24,
-   "sells": 24
+   "vol": 59986875,
+   "mcap": 43713906,
+   "ch24": -0.1,
+   "buys": 21,
+   "sells": 21
   },
   {
    "sym": "AI",
-   "tokenAddr": "0xb7dc871b1ca8a8b0a9cabfe578dafe5d195e4a9e",
-   "poolAddr": "0xd6a97424b73700b311b7650157deeba52b2b2b51c2e5ec6bd61155610333de1b",
-   "score": 52,
+   "tokenAddr": "0x82fbf304e2a8e24cd19e96aef262fc578b1a0671",
+   "poolAddr": "0x4f0fd885ac9e88bf26e00d6c68be88078a013c4ed00fba16543594deff8ed56c",
+   "score": 12,
    "flags": [
-    "LIQ OK",
+    "MICRO LIQ",
     "FRESH",
     "HOT VOL"
    ],
    "trend": "down",
-   "liq": 8267627,
-   "vol": 57646222,
-   "mcap": 23661322,
-   "ch24": 0.2,
-   "buys": 29,
-   "sells": 28
+   "liq": 0,
+   "vol": 57941768,
+   "mcap": 23593549,
+   "ch24": -0.1,
+   "buys": 22,
+   "sells": 22
   },
   {
    "sym": "ORBIO",
@@ -70,13 +70,46 @@
     "FRESH",
     "HOT VOL"
    ],
-   "trend": "up",
+   "trend": "flat",
    "liq": 0,
    "vol": 57558642,
    "mcap": 22323662,
    "ch24": -0.1,
    "buys": 30,
    "sells": 30
+  },
+  {
+   "sym": "HOOKR",
+   "tokenAddr": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+   "poolAddr": "0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
+   "score": 53,
+   "flags": [
+    "LIQ OK",
+    "SELL>BUY"
+   ],
+   "trend": "flat",
+   "liq": 311648,
+   "vol": 74910,
+   "mcap": 2228988,
+   "ch24": 4.7,
+   "buys": 181,
+   "sells": 432
+  },
+  {
+   "sym": "NANA",
+   "tokenAddr": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
+   "poolAddr": "0xbb28952f37eadec7459374413558666b5688a789",
+   "score": 53,
+   "flags": [
+    "LOW LIQ"
+   ],
+   "trend": "flat",
+   "liq": 141460,
+   "vol": 101959,
+   "mcap": 1686347,
+   "ch24": 62.6,
+   "buys": 397,
+   "sells": 306
   },
   {
    "sym": "WALLET",
@@ -87,44 +120,28 @@
     "LIQ OK"
    ],
    "trend": "down",
-   "liq": 1796580,
-   "vol": 262039,
-   "mcap": 19546921,
-   "ch24": -20,
-   "buys": 313,
-   "sells": 270
-  },
-  {
-   "sym": "HOOKR",
-   "tokenAddr": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
-   "poolAddr": "0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
-   "score": 65,
-   "flags": [
-    "LIQ OK"
-   ],
-   "trend": "up",
-   "liq": 308418,
-   "vol": 68628,
-   "mcap": 2202802,
-   "ch24": -6,
-   "buys": 205,
-   "sells": 272
+   "liq": 1834381,
+   "vol": 180662,
+   "mcap": 20064804,
+   "ch24": -5.6,
+   "buys": 192,
+   "sells": 241
   },
   {
    "sym": "NOVAAI",
    "tokenAddr": "0x51250b135174ca09450ec01c4aff73cf69dbb590",
    "poolAddr": "0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c",
-   "score": 73,
+   "score": 65,
    "flags": [
     "LIQ OK"
    ],
    "trend": "flat",
-   "liq": 1349910,
-   "vol": 635322,
+   "liq": 1322705,
+   "vol": 384049,
    "mcap": 0,
-   "ch24": 14.2,
-   "buys": 494,
-   "sells": 517
+   "ch24": -6.5,
+   "buys": 411,
+   "sells": 456
   },
   {
    "sym": "CLAWDE",
@@ -135,61 +152,12 @@
     "LIQ OK"
    ],
    "trend": "down",
-   "liq": 334673,
-   "vol": 67734,
-   "mcap": 1112377,
-   "ch24": -18,
-   "buys": 280,
-   "sells": 315
-  },
-  {
-   "sym": "ANT",
-   "tokenAddr": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-   "poolAddr": "0x75ae79fd767a7cc410ab4eed13f8d3498e878d6a",
-   "score": 65,
-   "flags": [
-    "LIQ OK"
-   ],
-   "trend": "down",
-   "liq": 856612,
-   "vol": 2724549,
-   "mcap": 3486147,
-   "ch24": -7.3,
-   "buys": 4450,
-   "sells": 5287
-  },
-  {
-   "sym": "VANISH",
-   "tokenAddr": "0xee6399f4796b2edf8e930f77d4e1c7fc34ff5840",
-   "poolAddr": "0xa367343e54decec63fbbc6deff2c29b0752fc796abf0188c92ad828b893941cb",
-   "score": 65,
-   "flags": [
-    "LIQ OK"
-   ],
-   "trend": "flat",
-   "liq": 289117,
-   "vol": 59810,
-   "mcap": 1689291,
-   "ch24": -0.5,
-   "buys": 228,
-   "sells": 197
-  },
-  {
-   "sym": "FRONG",
-   "tokenAddr": "0x6245e67affa44a23077f0ea7f981a8dc743a0c47",
-   "poolAddr": "0xacea8920877840033f0275c37f9b61550b5326917e948bcf8339714d96f9521a",
-   "score": 53,
-   "flags": [
-    "LIQ OK",
-    "SELL>BUY"
-   ],
-   "trend": "down",
-   "liq": 302317,
-   "vol": 33717,
-   "mcap": 1685343,
-   "ch24": -1.1,
-   "buys": 122,
-   "sells": 169
+   "liq": 313336,
+   "vol": 69566,
+   "mcap": 991211,
+   "ch24": -17,
+   "buys": 174,
+   "sells": 201
   },
   {
    "sym": "CHUMP",
@@ -199,13 +167,13 @@
    "flags": [
     "LOW LIQ"
    ],
-   "trend": "up",
-   "liq": 213788,
-   "vol": 94855,
-   "mcap": 1207746,
-   "ch24": 3.1,
-   "buys": 182,
-   "sells": 161
+   "trend": "down",
+   "liq": 218068,
+   "vol": 109670,
+   "mcap": 1249672,
+   "ch24": 6.2,
+   "buys": 198,
+   "sells": 184
   },
   {
    "sym": "RYFT",
@@ -216,47 +184,46 @@
     "LIQ OK",
     "BUY>SELL"
    ],
-   "trend": "flat",
-   "liq": 436456,
-   "vol": 21457,
-   "mcap": 5433223,
-   "ch24": -2.4,
-   "buys": 231,
-   "sells": 127
+   "trend": "up",
+   "liq": 452186,
+   "vol": 29138,
+   "mcap": 5705538,
+   "ch24": 5.7,
+   "buys": 234,
+   "sells": 133
   },
   {
-   "sym": "VOLT",
-   "tokenAddr": "0x5d102d1e69e77591d486aa4f663b3645151bbdf6",
-   "poolAddr": "0x02d356acd227e12a9573f0499f133c6e3b0af1c9",
-   "score": 57,
+   "sym": "FRONG",
+   "tokenAddr": "0x6245e67affa44a23077f0ea7f981a8dc743a0c47",
+   "poolAddr": "0xacea8920877840033f0275c37f9b61550b5326917e948bcf8339714d96f9521a",
+   "score": 65,
    "flags": [
-    "LOW LIQ",
+    "LIQ OK"
+   ],
+   "trend": "up",
+   "liq": 306515,
+   "vol": 61520,
+   "mcap": 1716379,
+   "ch24": 4.8,
+   "buys": 192,
+   "sells": 166
+  },
+  {
+   "sym": "ROBINCAT",
+   "tokenAddr": "0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
+   "poolAddr": "0x05c53aa8db4ac905381ba999d92a40a13fc0bc93b5d0a287ca16dc107bd8d11b",
+   "score": 37,
+   "flags": [
+    "MICRO LIQ",
     "BUY>SELL"
    ],
    "trend": "down",
-   "liq": 206337,
-   "vol": 7692,
-   "mcap": 2014579,
-   "ch24": 7.9,
-   "buys": 117,
-   "sells": 24
-  },
-  {
-   "sym": "TIBBIR",
-   "tokenAddr": "0x4db7374e966097be94c6680d49156d580f097bbf",
-   "poolAddr": "0xbf7dc545ff6d3b0e23f6264f7c23d4fa16a0f3bb1b26eda350593bd63a94da97",
-   "score": 53,
-   "flags": [
-    "LIQ OK",
-    "SELL>BUY"
-   ],
-   "trend": "flat",
-   "liq": 447735,
-   "vol": 203,
-   "mcap": 0,
-   "ch24": -2,
-   "buys": 14,
-   "sells": 25
+   "liq": 49674,
+   "vol": 32142,
+   "mcap": 374831,
+   "ch24": -17.7,
+   "buys": 192,
+   "sells": 128
   }
  ]
 }
